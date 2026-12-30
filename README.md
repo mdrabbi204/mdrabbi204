@@ -1,4 +1,4 @@
-![Md. Rabbi, Software Engineer, Enterprise and Banking Software](./assets/banner.svg)
+![Md. Rabbi, Software Engineer, Banking and Enterprise Applications](./assets/profile-banner.svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2F6FAB?style=flat-square)](https://mdrabbiportfolio.vercel.app)
 [![Resume](https://img.shields.io/badge/Resume-2F6FAB?style=flat-square)](https://mdrabbiportfolio.vercel.app/assets/documents/resume.pdf)
@@ -7,61 +7,60 @@
 
 ## About
 
-I build and maintain enterprise and banking software at **MicroMac Techno Valley Ltd.** in Dhaka, Bangladesh. Since 2023 I have worked on regulatory reporting for Bangladesh Bank, approval workflows, and the Excel, CSV and XML processing behind them.
+Software engineer in Dhaka, Bangladesh, with 3+ years of experience building and maintaining banking and enterprise applications. My work covers financial and regulatory reporting, foreign exchange, loan processing and anti-money-laundering systems.
 
-- **Core stack:** PHP, Laravel, CodeIgniter 3, MS SQL Server, MySQL, JavaScript
-- **Domain:** foreign exchange, credit and external debt reporting, collateral management, anti-money-laundering reporting
-- **Working style:** documented code, validated data, role-based access and a clear audit trail
+- **Core stack:** PHP, CodeIgniter 3, Microsoft SQL Server, T-SQL, JavaScript, jQuery, PhpSpreadsheet
+- **Strengths:** SQL development, financial data processing, Excel reporting, debugging, UAT support and production maintenance
+- **Focus:** reliable, secure and maintainable software for financial environments
 
 ## Technical skills
 
-**Backend**<br>
-![PHP](https://img.shields.io/badge/PHP-1F3A5F?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-1F3A5F?style=flat-square&logo=laravel&logoColor=white) ![CodeIgniter 3](https://img.shields.io/badge/CodeIgniter_3-1F3A5F?style=flat-square&logo=codeigniter&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-1F3A5F?style=flat-square) ![Composer](https://img.shields.io/badge/Composer-1F3A5F?style=flat-square&logo=composer&logoColor=white)
+**Languages and frameworks**<br>
+![PHP](https://img.shields.io/badge/PHP-1F3A5F?style=flat-square&logo=php&logoColor=white) ![CodeIgniter 3](https://img.shields.io/badge/CodeIgniter_3-1F3A5F?style=flat-square&logo=codeigniter&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1F3A5F?style=flat-square&logo=javascript&logoColor=white) ![jQuery](https://img.shields.io/badge/jQuery-1F3A5F?style=flat-square&logo=jquery&logoColor=white)
 
 **Database**<br>
-![MS SQL Server](https://img.shields.io/badge/MS_SQL_Server-1F3A5F?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-1F3A5F?style=flat-square&logo=mysql&logoColor=white) ![Stored Procedures](https://img.shields.io/badge/Stored_Procedures-1F3A5F?style=flat-square) ![Query Optimization](https://img.shields.io/badge/Query_Optimization-1F3A5F?style=flat-square)
+![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-1F3A5F?style=flat-square) ![T-SQL](https://img.shields.io/badge/T--SQL-1F3A5F?style=flat-square) ![Query Development](https://img.shields.io/badge/Query_Development-1F3A5F?style=flat-square) ![Query Optimization](https://img.shields.io/badge/Query_Optimization-1F3A5F?style=flat-square)
 
-**Frontend**<br>
-![JavaScript](https://img.shields.io/badge/JavaScript-1F3A5F?style=flat-square&logo=javascript&logoColor=white) ![jQuery](https://img.shields.io/badge/jQuery-1F3A5F?style=flat-square&logo=jquery&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-1F3A5F?style=flat-square&logo=html5&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1F3A5F?style=flat-square&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-1F3A5F?style=flat-square&logo=bootstrap&logoColor=white) ![AJAX](https://img.shields.io/badge/AJAX-1F3A5F?style=flat-square)
+**Reporting and file processing**<br>
+![PhpSpreadsheet](https://img.shields.io/badge/PhpSpreadsheet-1F3A5F?style=flat-square) ![Excel Reports](https://img.shields.io/badge/Excel_Reports-1F3A5F?style=flat-square) ![Data Processing](https://img.shields.io/badge/Data_Processing-1F3A5F?style=flat-square) ![Data Validation](https://img.shields.io/badge/Data_Validation-1F3A5F?style=flat-square)
 
-**Data and reporting**<br>
-![PhpSpreadsheet](https://img.shields.io/badge/PhpSpreadsheet-1F3A5F?style=flat-square) ![Excel and CSV](https://img.shields.io/badge/Excel_and_CSV-1F3A5F?style=flat-square) ![XML](https://img.shields.io/badge/XML-1F3A5F?style=flat-square) ![PDF Reports](https://img.shields.io/badge/PDF_Reports-1F3A5F?style=flat-square) ![Dashboards](https://img.shields.io/badge/Dashboards-1F3A5F?style=flat-square)
-
-**Enterprise systems**<br>
-![Maker-Checker Workflow](https://img.shields.io/badge/Maker--Checker_Workflow-1F3A5F?style=flat-square) ![RBAC](https://img.shields.io/badge/RBAC-1F3A5F?style=flat-square) ![Audit Trail](https://img.shields.io/badge/Audit_Trail-1F3A5F?style=flat-square) ![Batch Processing](https://img.shields.io/badge/Batch_Processing-1F3A5F?style=flat-square)
-
-**Quality and delivery**<br>
-![Git](https://img.shields.io/badge/Git-1F3A5F?style=flat-square&logo=git&logoColor=white) ![Unit Testing](https://img.shields.io/badge/Unit_Testing-1F3A5F?style=flat-square) ![Functional Testing](https://img.shields.io/badge/Functional_Testing-1F3A5F?style=flat-square) ![Production Deployment](https://img.shields.io/badge/Production_Deployment-1F3A5F?style=flat-square) ![Technical Documentation](https://img.shields.io/badge/Technical_Documentation-1F3A5F?style=flat-square)
+**Testing and delivery**<br>
+![Git](https://img.shields.io/badge/Git-1F3A5F?style=flat-square&logo=git&logoColor=white) ![Unit Testing](https://img.shields.io/badge/Unit_Testing-1F3A5F?style=flat-square) ![Functional Testing](https://img.shields.io/badge/Functional_Testing-1F3A5F?style=flat-square) ![UAT Support](https://img.shields.io/badge/UAT_Support-1F3A5F?style=flat-square) ![Production Deployment](https://img.shields.io/badge/Production_Deployment-1F3A5F?style=flat-square) ![Technical Documentation](https://img.shields.io/badge/Technical_Documentation-1F3A5F?style=flat-square)
 
 **Used in personal projects**<br>
-![React](https://img.shields.io/badge/React-1F3A5F?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-1F3A5F?style=flat-square&logo=typescript&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-1F3A5F?style=flat-square&logo=kotlin&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-1F3A5F?style=flat-square&logo=firebase&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-1F3A5F?style=flat-square&logo=laravel&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-1F3A5F?style=flat-square&logo=mysql&logoColor=white) ![React](https://img.shields.io/badge/React-1F3A5F?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-1F3A5F?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1F3A5F?style=flat-square&logo=tailwindcss&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-1F3A5F?style=flat-square&logo=kotlin&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-1F3A5F?style=flat-square&logo=firebase&logoColor=white)
 
 ## Experience
 
-| Role | Company | Period |
-| :-- | :-- | :-- |
-| **Associate Programmer** | MicroMac Techno Valley Ltd. | Jan 2026 – Present |
-| **Assistant Programmer** | MicroMac Techno Valley Ltd. | Jun 2023 – Dec 2025 |
-| **Junior Software Engineer** | BDSoftFair | Feb 2022 – Oct 2022 |
-| **Software Engineer Intern** | MassiveStar Studio Ltd | Nov 2021 – Jan 2022 |
+### Associate Programmer
+Banking software | January 2026 – Present
 
-**In my current role**
-
-- Build features, enhancements and fixes for banking applications, based on business and regulatory requirements
+- Develop, test and maintain banking applications with senior developers and technical leads
+- Implement features, enhancements and fixes based on business and regulatory requirements
 - Write and optimize SQL Server queries for financial data processing and reporting
 - Investigate and resolve production and UAT issues
-- Test my modules, take part in code reviews and maintain technical documentation
+- Take part in code reviews and maintain technical documentation
 
-**Selected professional work** (proprietary, so the source is not public)
+### Assistant Programmer
+Banking and enterprise software | June 2023 – December 2025
 
-| System | What it does | My role |
+- Supported new features, fixes and enhancements using PHP, CodeIgniter and SQL Server
+- Built report data processing and Excel export features with PhpSpreadsheet
+- Carried out debugging, unit testing, defect reporting and routine maintenance
+- Prepared test data and supported functional testing
+
+## Key banking systems
+
+These systems are proprietary, so the source code is not public.
+
+| System | Domain | My work |
 | :-- | :-- | :-- |
-| **PSED Reporting** | Private sector external debt data entry and reports for Bangladesh Bank | Developed the module |
-| **FDI Reporting** | Foreign direct investment data entry and reports for Bangladesh Bank | Developed the module |
-| **FX Return** | Automates banks' foreign exchange returns, with text and XML output | Product support, new modules |
-| **Credit Return** | Generates regulatory credit returns, including stress testing and CAMELS | Product support, new modules |
-| **goAML Middleware** | Connects core banking to the goAML portal and generates CTR XML files | Product support, new modules |
-| **CSMS** | Collateral management with regulator-defined validation | Product support, new modules |
+| **FX Credit** | Foreign exchange | Credit processing modules, SQL Server optimization, regulatory reports and Excel export |
+| **FDI** | Foreign direct investment | Modules for investment data processing, validation and regulatory reporting |
+| **PSED** | Loan processing | Loan modules, approval workflows, and customer and loan data queries |
+| **goAML** | Anti-money laundering | Customer, account and transaction modules, with data mapping and validation for regulatory reports |
+| **E-Banking Reporting** | Electronic banking | Reporting features, SQL Server queries, Excel export and discrepancy investigation |
+| **CMSME Reporting** | Small business finance | Queries, validation and reports for CMSME financial data |
 
 ## Public projects
 
@@ -83,9 +82,9 @@ Responsive portfolio with project case studies and light and dark themes. [View 
 
 ## Education and publication
 
-- **BSc in Computer Engineering**, Bangladesh University of Business & Technology (BUBT), 2017 – 2021
+- **BSc in Computer Science and Engineering**, Bangladesh University of Business and Technology (BUBT), 2021. CGPA 3.60 out of 4.00
 - **Publication:** [BLS: Bank Loan Sanction Using Blockchain Authenticity, Transparency and Reliability](https://ieeexplore.ieee.org/document/9641104), IEEE, 2021
 
 ## Contact
 
-For work on PHP, banking or reporting systems, email [md.rabbi.web@gmail.com](mailto:md.rabbi.web@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/rabbi204/).
+For banking, reporting or PHP development work, email [md.rabbi.web@gmail.com](mailto:md.rabbi.web@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/rabbi204/).
