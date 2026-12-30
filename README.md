@@ -9,14 +9,14 @@
 
 Software engineer in Dhaka, Bangladesh, with 3+ years of experience building and maintaining banking and enterprise applications. My work covers financial and regulatory reporting, foreign exchange, loan processing and anti-money-laundering systems.
 
-- **Core stack:** PHP, CodeIgniter 3, Microsoft SQL Server, T-SQL, JavaScript, jQuery, PhpSpreadsheet
+- **Core stack:** PHP, Laravel, CodeIgniter 3, Microsoft SQL Server, T-SQL, JavaScript, jQuery, PhpSpreadsheet
 - **Strengths:** SQL development, financial data processing, Excel reporting, debugging, UAT support and production maintenance
 - **Focus:** reliable, secure and maintainable software for financial environments
 
 ## Technical skills
 
 **Languages and frameworks**<br>
-![PHP](https://img.shields.io/badge/PHP-1F3A5F?style=flat-square&logo=php&logoColor=white) ![CodeIgniter 3](https://img.shields.io/badge/CodeIgniter_3-1F3A5F?style=flat-square&logo=codeigniter&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1F3A5F?style=flat-square&logo=javascript&logoColor=white) ![jQuery](https://img.shields.io/badge/jQuery-1F3A5F?style=flat-square&logo=jquery&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-1F3A5F?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-1F3A5F?style=flat-square&logo=laravel&logoColor=white) ![CodeIgniter 3](https://img.shields.io/badge/CodeIgniter_3-1F3A5F?style=flat-square&logo=codeigniter&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1F3A5F?style=flat-square&logo=javascript&logoColor=white) ![jQuery](https://img.shields.io/badge/jQuery-1F3A5F?style=flat-square&logo=jquery&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-1F3A5F?style=flat-square)
 
 **Database**<br>
 ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-1F3A5F?style=flat-square) ![T-SQL](https://img.shields.io/badge/T--SQL-1F3A5F?style=flat-square) ![Query Development](https://img.shields.io/badge/Query_Development-1F3A5F?style=flat-square) ![Query Optimization](https://img.shields.io/badge/Query_Optimization-1F3A5F?style=flat-square)
@@ -25,10 +25,10 @@ Software engineer in Dhaka, Bangladesh, with 3+ years of experience building and
 ![PhpSpreadsheet](https://img.shields.io/badge/PhpSpreadsheet-1F3A5F?style=flat-square) ![Excel Reports](https://img.shields.io/badge/Excel_Reports-1F3A5F?style=flat-square) ![Data Processing](https://img.shields.io/badge/Data_Processing-1F3A5F?style=flat-square) ![Data Validation](https://img.shields.io/badge/Data_Validation-1F3A5F?style=flat-square)
 
 **Testing and delivery**<br>
-![Git](https://img.shields.io/badge/Git-1F3A5F?style=flat-square&logo=git&logoColor=white) ![Unit Testing](https://img.shields.io/badge/Unit_Testing-1F3A5F?style=flat-square) ![Functional Testing](https://img.shields.io/badge/Functional_Testing-1F3A5F?style=flat-square) ![UAT Support](https://img.shields.io/badge/UAT_Support-1F3A5F?style=flat-square) ![Production Deployment](https://img.shields.io/badge/Production_Deployment-1F3A5F?style=flat-square) ![Technical Documentation](https://img.shields.io/badge/Technical_Documentation-1F3A5F?style=flat-square)
+![Git](https://img.shields.io/badge/Git-1F3A5F?style=flat-square&logo=git&logoColor=white) ![SVN](https://img.shields.io/badge/SVN-1F3A5F?style=flat-square) ![Unit Testing](https://img.shields.io/badge/Unit_Testing-1F3A5F?style=flat-square) ![Functional Testing](https://img.shields.io/badge/Functional_Testing-1F3A5F?style=flat-square) ![UAT Support](https://img.shields.io/badge/UAT_Support-1F3A5F?style=flat-square) ![Production Deployment](https://img.shields.io/badge/Production_Deployment-1F3A5F?style=flat-square) ![Technical Documentation](https://img.shields.io/badge/Technical_Documentation-1F3A5F?style=flat-square)
 
 **Used in personal projects**<br>
-![Laravel](https://img.shields.io/badge/Laravel-1F3A5F?style=flat-square&logo=laravel&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-1F3A5F?style=flat-square&logo=mysql&logoColor=white) ![React](https://img.shields.io/badge/React-1F3A5F?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-1F3A5F?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1F3A5F?style=flat-square&logo=tailwindcss&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-1F3A5F?style=flat-square&logo=kotlin&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-1F3A5F?style=flat-square&logo=firebase&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-1F3A5F?style=flat-square&logo=mysql&logoColor=white) ![React](https://img.shields.io/badge/React-1F3A5F?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-1F3A5F?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1F3A5F?style=flat-square&logo=tailwindcss&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-1F3A5F?style=flat-square&logo=kotlin&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-1F3A5F?style=flat-square&logo=firebase&logoColor=white)
 
 ## Experience
 
